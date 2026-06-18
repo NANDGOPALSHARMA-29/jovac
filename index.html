@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form-validation</title>
+</head>
+<body>
+    <input type="text" name="" id="input" placeholder="enter a text">
+    <button id="button">submit</button>
+    <p id="msg"></p>
+    <script>
+        let button = document.querySelector("button");
+        let input = document.querySelector("input");
+        let msg = document.querySelector("#msg");
+        button.addEventListener("click",function(){
+            if(input.value.trim()==""){
+                msg.innerText = "Form is empty !!!";
+                msg.style.color = "red";
+            }else if(input.value.length<6){
+                msg.innerText = "Length is Small !!!";
+                msg.style.color = "red";
+            }
+            else{
+                msg.innerText = "Form submitted !!!";
+                msg.style.color = "green";
+            }
+            input.value = "";
+        });
+    </script>
+</body>
+</html>
