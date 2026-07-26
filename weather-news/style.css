@@ -1,0 +1,44 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    background-color:white;
+}
+
+#container{
+    padding: 20px;
+    background-color:white;
+    color:black;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    max-width: 600px;
+    width: 100%;
+}
+#weather{
+    gap: 50px;
+    margin-bottom: 20px;
+}
+button{
+    margin-left: 20px;
+    height: 30px;
+    padding: 5px;
+}
+input{
+    width: 250px;
+    height: 30px;
+    padding: 7px;
+    border-radius: 10px;
+}
+#para{
+    margin-top: 20px;
+
+}
+
+
